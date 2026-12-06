@@ -1,5 +1,5 @@
-版本号：1.0.6
-更新时间：2026-11-1
+版本号：1.0.1
+更新时间：2026-12-1
 
 //角色
 Bruce Wayne：布鲁斯·韦恩
@@ -11,22 +11,66 @@ Arthur Curry：亚瑟·库瑞
 Tim Drake：提姆·德雷克
 Minhkhoa Khan：明科·汗
 Lois Lane：路易斯·莲恩
+Matches Malone：火柴·马龙
+The Batman Who Laughs:狂笑之蝠
+Mister Mxyzptlk:捣蛋鬼
+
+//反派
+Poison Ivy:毒藤女
+Croc：杀手鳄
+Penguin:企鹅人
+Cobblepot：科波特
+Scarecrow：稻草人
+Deadshot:死亡射手
 
 //称号昵称
 Green Lantern：绿灯侠
+Green Lantern Corps:绿灯军团
 Lantern：灯侠
 Brucie：布鲁西
 Batsy：小蝙蝠
 Bats：蝙蝠
 Jon：乔
 Khoa：科
+Master Bruce:布鲁斯少爷
+
+//地点
+Gotham：哥谭
+Batmobile:蝙蝠车
+Batcave:蝙蝠洞
+the Cave:蝙蝠洞
+Batarang:蝙蝠镖
+Arkham Asylum:阿卡姆疯人院
+Arkham:阿卡姆
+"Bat-Signal":蝙蝠灯
+Blackgate Penitentiary:黑门监狱
+Court of Owls:猫头鹰法庭
+Metropolis:大都会
+Themyscira:天堂岛
+Insurgency:反叛军基地
+Fortress Of Soulitude:孤独堡垒
+Watchtower:瞭望塔
+Hall Of Justice:正义大厅
+Central City：中心城
+Blackgate：黑门监狱
+the Pit:拉撒路池
+Lazarus pit:拉萨路池
+phantom zone：幻影地带
 
 //其他
-Gotham：哥谭
+"No-killing rule":不杀原则
+Crisis on Infinite Earths=无限地球危机
+"No Man's Land"=无主之地
 Replying to：转发自
 Identity Porn：身份梗
 Rao：拉奥
-
+Doomsday：毁灭日
+Brother Eye:兄弟眼
+costume:战衣
+rogue：恶棍
+Protocol：预案
+utility belt:多功能腰带
+domino:多米诺面具
 
 //通用词条
 Superbat：超编
@@ -38,6 +82,7 @@ big blue：蓝大个
 alpha：Alpha
 beta：Beta
 omega：Omega
+
 
 
 //禁翻词条
