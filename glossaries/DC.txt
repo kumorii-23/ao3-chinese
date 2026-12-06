@@ -1,6 +1,9 @@
 版本号：1.0.1
 更新时间：2026-12-1
 
+词条
+// 此区域区分大小写，用于翻译人名等专有名词
+
 //角色
 Bruce Wayne：布鲁斯·韦恩
 Clark Kent：克拉克·肯特
@@ -72,7 +75,9 @@ Protocol：预案
 utility belt:多功能腰带
 domino:多米诺面具
 
-//通用词条
+通用词条
+// 此区域不区分大小写，用于翻译通用概念
+
 Superbat：超编
 Bruceman：蝙布
 bruceman：蝙布
@@ -84,8 +89,7 @@ beta：Beta
 omega：Omega
 
 
-
-//禁翻词条
+禁翻词条
 POV
 AU
 GCPD
