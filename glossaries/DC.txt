@@ -1,4 +1,4 @@
-版本号：1.0.2
+版本号：1.0.3
 维护者：
 更新时间：2026-12-1
 
@@ -37,6 +37,7 @@ Bats：蝙蝠
 Jon：乔
 Khoa：科
 Master Bruce:布鲁斯少爷
+Smallville：小镇男孩
 
 //地点
 Gotham：哥谭
@@ -75,6 +76,7 @@ rogue：恶棍
 Protocol：预案
 utility belt:多功能腰带
 domino:多米诺面具
+Banana muffin：香蕉马芬
 
 通用词条
 // 此区域不区分大小写，用于翻译通用概念
